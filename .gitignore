@@ -18,3 +18,17 @@ results/tables/
 # Keep raw and processed data local unless intentionally tracked
 # data/raw/
 # data/processed/
+
+# Keep Python caches and virtual environments excluded
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Include research results and evaluation artifacts
+!results/
+!results/figures/
+!results/figures/**
+!results/models/
+!results/models/**
+!results/tables/
+!results/tables/**
